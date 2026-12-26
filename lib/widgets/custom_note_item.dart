@@ -15,29 +15,32 @@ class NoteItem extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.end,
         children: [
-          ListTile(
-            title: const Text(
-              'Flutter Tips',
-              style: TextStyle(color: Colors.black, fontSize: 26),
-            ),
-            subtitle: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 16),
-              child: Text(
-                'Build your Career with thrwat samy',
-                style: TextStyle(
-                  color: Colors.black.withValues(alpha: 0.5),
-                  fontSize: 18,
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 0),
+            child: ListTile(
+              title: const Text(
+                'Flutter Tips',
+                style: TextStyle(color: Colors.black, fontSize: 26),
+              ),
+              subtitle: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 16),
+                child: Text(
+                  'Build your Career with thrwat samy',
+                  style: TextStyle(
+                    color: Colors.black.withValues(alpha: 0.5),
+                    fontSize: 18,
+                  ),
                 ),
               ),
-            ),
-            trailing: IconButton(
-              onPressed: () {},
-              icon: Padding(
-                padding: const EdgeInsets.only(bottom: 32),
-                child: const FaIcon(
-                  FontAwesomeIcons.trash,
-                  color: Colors.black,
-                  size: 24,
+              trailing: IconButton(
+                onPressed: () {},
+                icon: Padding(
+                  padding: const EdgeInsets.only(bottom: 32),
+                  child: const FaIcon(
+                    FontAwesomeIcons.trash,
+                    color: Colors.black,
+                    size: 24,
+                  ),
                 ),
               ),
             ),
