@@ -13,7 +13,7 @@ class NotesListView extends StatelessWidget {
         itemBuilder: (context, index) {
           return Padding(
             padding: EdgeInsets.symmetric(vertical: 4),
-            child: const NoteItem(),
+            child: NoteItem(),
           );
         },
       ),
