@@ -3,7 +3,7 @@ import 'package:notes_app/widgets/Edit_Note_View_Body.dart';
 
 class EditNoteView extends StatelessWidget {
   const EditNoteView({super.key});
-  static String id = 'EditNoteView';
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(body: EditNoteViewBody());
