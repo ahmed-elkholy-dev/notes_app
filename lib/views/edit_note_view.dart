@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:notes_app/cubits/notes_cubit/notes_cubit.dart';
 import 'package:notes_app/widgets/Edit_Note_View_Body.dart';
 
 class EditNoteView extends StatelessWidget {
