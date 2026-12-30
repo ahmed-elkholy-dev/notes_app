@@ -43,9 +43,9 @@ class _AddNoteFormState extends State<AddNoteForm> {
             hint: 'content',
             maxLines: 5,
           ),
-
+          const SizedBox(height: 32),
           const ColorsListView(),
-          const SizedBox(height: 38),
+          const SizedBox(height: 32),
 
           BlocBuilder<AddNoteCubit, AddNoteState>(
             builder: (context, state) {
